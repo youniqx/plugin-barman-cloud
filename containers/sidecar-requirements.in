@@ -1,3 +1,4 @@
-barman[azure,cloud,google,snappy,zstandard,lz4]==3.18.0
+barman[azure,cloud,google,snappy,zstandard,lz4] @ https://github.com/EnterpriseDB/barman/archive/75e40494daabbe134eeb75a739ce7b99409f6efc.tar.gz
+pycryptodome
 setuptools==82.0.1
 zipp>=3.19.1 # not directly required, pinned by Snyk to avoid a vulnerability

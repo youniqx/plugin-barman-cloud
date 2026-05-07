@@ -1,0 +1,7 @@
+{
+  "default": "xchacha-2026-05",
+  "xchacha-2026-05": {
+    "cipher": "XChaCha20-poly1305",
+    "key256b64": "REPLACE_WITH_BASE64_32_BYTE_KEY"
+  }
+}
